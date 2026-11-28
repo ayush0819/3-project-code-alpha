@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ayush Yadav | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111a2e;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 8%;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home h3 {
+    color: #38bdf8;
+    font-size: 22px;
+}
+
+.home h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.home h2 {
+    font-size: 28px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.home p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 85px;
+    font-weight: bold;
+    box-shadow: 0 0 40px #38bdf855;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #38bdf8;
+    color: #0b1120;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* Common Sections */
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #38bdf8;
+}
+
+/* About */
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* Education */
+
+.education-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.edu-box {
+    background: #172338;
+    padding: 25px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.edu-box:hover {
+    transform: translateX(8px);
+}
+
+.edu-box h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.edu-box p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Skills */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.skill {
+    background: #172338;
+    border: 1px solid #38bdf8;
+    padding: 18px 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #38bdf8;
+    color: #0b1120;
+    transform: translateY(-7px);
+}
+
+/* Projects */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.project {
+    background: #172338;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px #38bdf822;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.project small {
+    display: block;
+    margin-top: 15px;
+    color: #38bdf8;
+}
+
+/* Contact */
+
+.contact-content {
+    text-align: center;
+    color: #cbd5e1;
+    line-height: 2;
+}
+
+.contact-content a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    background: #111a2e;
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* Responsive */
+
+@media(max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+    .home h2 {
+        font-size: 22px;
+    }
+
+    .profile {
+        width: 200px;
+        height: 200px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+
+/* Animation */
+
+section {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">Ayush.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- Home -->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>I'm Ayush Yadav</h1>
+
+        <h2>BCA Student | Web Developer</h2>
+
+        <p>
+            I am a BCA student passionate about technology,
+            programming and web development. I enjoy learning
+            new skills and creating useful websites.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+    <div class="profile">
+        AY
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        About <span>Me</span>
+    </h2>
+
+    <div class="about-content">
+
+        <p>
+            My name is Ayush Yadav. I am currently pursuing
+            Bachelor of Computer Applications (BCA) from
+            Bakliwal Foundation College, affiliated with
+            Kavikulguru Kalidas Sanskrit University.
+
+            I have knowledge of HTML, C, C++, MS Office
+            and computer fundamentals.
+
+            My goal is to improve my technical skills
+            and build a successful career in IT.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+    <h2 class="section-title">
+        My <span>Education</span>
+    </h2>
+
+    <div class="education-container">
+
+        <div class="edu-box">
+
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+
+            <p>
+                Bakliwal Foundation College<br>
+                Kavikulguru Kalidas Sanskrit University<br>
+                Expected Graduation: 2027
+            </p>
+
+        </div>
+
+        <div class="edu-box">
+
+            <h3>Higher Secondary (12th)</h3>
+
+            <p>
+                Tilak Junior College of Science and Commerce<br>
+                Maharashtra Board<br>
+                Passing Year: 2024
+            </p>
+
+        </div>
+
+        <div class="edu-box">
+
+            <h3>Secondary School (10th)</h3>
+
+            <p>
+                Navi Mumbai Vidyalay<br>
+                Maharashtra State Board<br>
+                Passing Year: 2022
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+    <h2 class="section-title">
+        My <span>Skills</span>
+    </h2>
+
+    <div class="skills-container">
+
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">C++</div>
+        <div class="skill">MS Office</div>
+        <div class="skill">Computer Knowledge</div>
+
+    </div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+    <h2 class="section-title">
+        My <span>Projects</span>
+    </h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+
+            <h3>Image Gallery</h3>
+
+            <p>
+                A responsive image gallery website
+                with category filters, image preview
+                and next and previous navigation.
+            </p>
+
+            <small>HTML | CSS | JavaScript</small>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Modern Calculator</h3>
+
+            <p>
+                A calculator website that performs
+                addition, subtraction, multiplication
+                and division with keyboard support.
+            </p>
+
+            <small>HTML | CSS | JavaScript</small>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+    <h2 class="section-title">
+        Contact <span>Me</span>
+    </h2>
+
+    <div class="contact-content">
+
+        <p>Thank you for visiting my portfolio!</p>
+
+        <p>
+            Email:
+            <a href="mailto:your-email@example.com">
+                your-email@example.com
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/" target="_blank">
+                Visit LinkedIn
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/" target="_blank">
+                Visit GitHub
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Ayush Yadav | Personal Portfolio Website
+    </p>
+
+</footer>
+
+</body>
+</html>
